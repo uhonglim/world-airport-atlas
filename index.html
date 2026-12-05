@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12272c">
+  <meta name="description" content="浏览 2025 年全球旅客吞吐量前 20 名机场的精细平面地图。按地区、城市、机场名称或代码检索，在线放大并下载矢量原图。">
+  <title>世界机场图集 · World Airport Atlas</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要内容</a>
+  <header class="masthead">
+    <div class="wrap mast-inner">
+      <a class="brand" href="#" aria-label="世界机场图集首页">
+        <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <path d="M2 21.5 22.6 4m-15 21.5L28.2 8m-15 21.4 20.6-17.5" stroke="currentColor" stroke-width="2.7"/>
+          <path d="m5.5 5.2 25 23.5" stroke="#ddbd81" stroke-width="3"/>
+        </svg>
+        <span>World Airport Atlas</span>
+      </a>
+      <nav aria-label="主导航"><a href="#collection">图集目录</a><a href="#sources">数据来源</a></nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section id="home-view">
+      <div class="hero">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <div class="edition"><span></span>2025 年度图集</div>
+            <h1>世界机场图集</h1>
+            <p>从亚特兰大到吉隆坡，探索全球旅客吞吐量最高的 20 座机场，看清每一座机场的跑道、滑行道与航站楼布局。</p>
+            <a class="hero-action" href="#collection">浏览全部机场 <span aria-hidden="true">↓</span></a>
+          </div>
+          <a class="hero-map" href="#airport/HND" aria-label="打开东京羽田机场地图">
+            <img src="./assets/previews/HND-hero.webp" alt="东京羽田机场的中央航站区和周边滑行道" fetchpriority="high" onerror="this.onerror=null;this.src='./assets/maps/HND.svg'">
+            <div class="hero-caption">
+              <span><b>HND</b><span class="caption-divider"></span>东京羽田机场 · 航站区</span>
+              <span class="hero-open">查看地图 <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </div>
+      </div>
+      <section class="collection wrap" id="collection" aria-labelledby="catalog-title">
+        <div class="collection-heading">
+          <div><h2 id="catalog-title">机场目录</h2><p>按 2025 年全年旅客吞吐量排名</p></div>
+          <label class="search">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.3" cy="10.3" r="6.6"/><path d="m15.2 15.2 5.2 5.2"/></svg>
+            <input id="search" type="search" placeholder="搜索机场、城市或代码" aria-label="搜索机场、城市或代码" autocomplete="off">
+          </label>
+        </div>
+        <div class="filters"><div class="region-list" id="regions" role="group" aria-label="按地区筛选"></div><output id="count" aria-live="polite"></output></div>
+        <div id="cards" class="cards" aria-label="机场地图目录"><p class="status">正在载入机场目录…</p></div>
+      </section>
+    </section>
+    <section id="detail-view" class="wrap detail" hidden></section>
+  </main>
+  <footer id="sources">
+    <div class="wrap foot-inner">
+      <div><h2>数据来源</h2><p>排名采用 ACI World 的旅客吞吐量统计，合计国内与国际旅客。旅客量为 2025 年全年数据，地图采用制作时的公开地理数据。</p></div>
+      <ul>
+        <li><a href="https://aci.aero/resources/busiest-airports-in-the-world/" target="_blank" rel="noopener">ACI World 机场排名 <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">地图数据 © OpenStreetMap contributors <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://maps-cf.gsi.go.jp/development/vt.html" target="_blank" rel="noopener">羽田海岸线 · 日本国土地理院 <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </div>
+  </footer>
+  <noscript>机场目录需要启用 JavaScript。可直接<a href="./assets/maps/HND.svg">打开东京羽田机场矢量地图</a>。</noscript>
+</body>
+</html>
